@@ -1,0 +1,10 @@
+logs/
+data/
+runtime/
+
+*.log
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+Desktop.ini
